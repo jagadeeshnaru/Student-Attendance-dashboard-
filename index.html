@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Attendance Dashboard</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231f6feb'/%3E%3Cpath d='M18 18h28v28H18z' fill='white' opacity='.2'/%3E%3Cpath d='M22 24h20M22 32h20M22 40h12' stroke='white' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <main class="app-shell">
+        <section class="login-view" id="loginView" aria-labelledby="loginTitle">
+            <div class="brand-panel">
+                <p class="eyebrow">Student Portal</p>
+                <h1 id="loginTitle">Attendance Login</h1>
+                <p class="intro">Enter your roll number and password to open your student attendance dashboard.</p>
+                <div class="status-strip">
+                    <span>Academic Year</span>
+                    <span>2026</span>
+                </div>
+            </div>
+
+            <form class="login-card" id="loginForm">
+                <div class="form-heading">
+                    <h2>Login</h2>
+                    <p>Use your student credentials</p>
+                </div>
+
+                <label for="rollNumber">Roll number</label>
+                <input id="rollNumber" name="rollNumber" type="text" inputmode="text" autocomplete="username" placeholder="use: 22A91A0501" required />
+
+                <label for="password">Password</label>
+                <div class="password-field">
+                    <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Enter password 1234" minlength="4" required />
+                    <button class="password-toggle" id="passwordToggle" type="button" aria-label="Show password" aria-pressed="false">
+              <span aria-hidden="true" id="passwordToggleIcon">&#128065;</span>
+            </button>
+                </div>
+
+                <p class="error-message" id="errorMessage" role="alert"></p>
+                <button type="submit" id="signInButton">
+            <span id="buttonText">Sign in</span>
+          </button>
+            </form>
+        </section>
+
+        <section class="dashboard-view hidden" id="dashboardView" aria-labelledby="dashboardTitle">
+            <aside class="sidebar">
+                <div>
+                    <p class="eyebrow">Student Portal</p>
+                    <h2 id="studentName">Student</h2>
+                    <p class="muted" id="studentRoll">Roll number</p>
+                </div>
+
+                <nav aria-label="Dashboard menu">
+                    <button class="menu-button active" type="button" data-view="profileView">Student Details</button>
+                    <button class="menu-button" type="button" data-view="analysisView">Attendance Analysis</button>
+                    <button class="menu-button" type="button" data-view="absentsView">Absent Details</button>
+                </nav>
+
+                <button class="secondary-button" id="logoutButton" type="button">Log out</button>
+            </aside>
+
+            <div class="dashboard-content">
+                <header class="dashboard-header">
+                    <div>
+                        <p class="eyebrow">Dashboard</p>
+                        <h1 id="dashboardTitle">Student Attendance</h1>
+                    </div>
+                    <div class="profile-chip">
+                        <span id="initials">ST</span>
+                        <div>
+                            <strong id="chipName">Student</strong>
+                            <small id="chipDepartment">Department</small>
+                        </div>
+                    </div>
+                </header>
+
+                <section class="dashboard-page active-page" id="profileView">
+                    <div class="student-summary">
+                        <article>
+                            <span>Student Name</span>
+                            <strong id="detailName">Student</strong>
+                        </article>
+                        <article>
+                            <span>Roll Number</span>
+                            <strong id="detailRoll">Roll number</strong>
+                        </article>
+                        <article>
+                            <span>Department</span>
+                            <strong id="detailDepartment">Computer Science</strong>
+                        </article>
+                    </div>
+
+                    <article class="panel">
+                        <div class="panel-heading">
+                            <h2>Subject Attendance</h2>
+                            <span id="overallAttendance">0%</span>
+                        </div>
+                        <div class="subject-filter" id="subjectFilter" aria-label="Select subjects for overall attendance"></div>
+                        <div class="attendance-table" id="attendanceTable"></div>
+                    </article>
+                </section>
+
+                <section class="dashboard-page" id="analysisView">
+                    <article class="panel analysis-panel">
+                        <div class="panel-heading">
+                            <h2>Attendance Analysis</h2>
+                            <span>Pie Chart</span>
+                        </div>
+                        <div class="chart-layout">
+                            <div class="pie-chart" id="pieChart" aria-label="Attendance pie chart"></div>
+                            <div class="chart-stat">
+                                <span>Present</span>
+                                <strong id="presentPercent">0%</strong>
+                                <small id="absentPercent">0% absent</small>
+                            </div>
+                        </div>
+                        <div class="legend">
+                            <span><i class="present-dot"></i> Present classes</span>
+                            <span><i class="absent-dot"></i> Absent classes</span>
+                        </div>
+                    </article>
+                </section>
+
+                <section class="dashboard-page" id="absentsView">
+                    <div class="student-summary single">
+                        <article>
+                            <span>Total Absents</span>
+                            <strong id="totalAbsents">0</strong>
+                        </article>
+                    </div>
+
+                    <article class="panel">
+                        <div class="panel-heading">
+                            <h2>Subject Absent Count</h2>
+                            <span>Click a subject</span>
+                        </div>
+                        <div class="absence-list" id="absenceList"></div>
+                    </article>
+                </section>
+            </div>
+        </section>
+
+        <footer class="site-footer">
+            <p>&copy; 2026 Jagadeesh Naru. All rights reserved.</p>
+            <div class="social-links" aria-label="Social media links">
+                <a href="https://www.linkedin.com/in/jagadeeshnaru/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://github.com/jagadeeshnaru" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+        </footer>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

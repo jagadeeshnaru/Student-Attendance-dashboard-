@@ -1,0 +1,427 @@
+{
+  "status": 200,
+  "statusText": "OK",
+  "title": "GEMS",
+  "url": "http://mitsims.in/",
+  "heading": "",
+  "forms": [
+    {
+      "action": "http://mitsims.in/login.action",
+      "method": "post",
+      "inputs": [
+        {
+          "tag": "input",
+          "type": "email",
+          "name": "userId",
+          "id": "inputEmail",
+          "placeholder": "username",
+          "text": ""
+        },
+        {
+          "tag": "input",
+          "type": "password",
+          "name": "password",
+          "id": "inputPassword",
+          "placeholder": "password",
+          "text": ""
+        },
+        {
+          "tag": "button",
+          "type": "submit",
+          "name": "",
+          "id": "staffSubmitButton",
+          "placeholder": "",
+          "text": "Login"
+        }
+      ]
+    },
+    {
+      "action": "http://mitsims.in/relogin.action",
+      "method": "post",
+      "inputs": []
+    },
+    {
+      "action": "http://mitsims.in/studentLogin/studentLogin.action?personType=student",
+      "method": "post",
+      "inputs": [
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "userId",
+          "id": "inputStuId",
+          "placeholder": "Register No",
+          "text": ""
+        },
+        {
+          "tag": "input",
+          "type": "password",
+          "name": "password",
+          "id": "inputPassword",
+          "placeholder": "password",
+          "text": ""
+        },
+        {
+          "tag": "button",
+          "type": "submit",
+          "name": "",
+          "id": "studentSubmitButton",
+          "placeholder": "",
+          "text": "Login"
+        }
+      ]
+    },
+    {
+      "action": "http://mitsims.in/studentLogin/studentReDirect.action?personType=student",
+      "method": "get",
+      "inputs": []
+    },
+    {
+      "action": "http://mitsims.in/studentLogin/studentLogin.action?personType=parent",
+      "method": "post",
+      "inputs": [
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "userId",
+          "id": "inputParId",
+          "placeholder": "Register No",
+          "text": ""
+        },
+        {
+          "tag": "input",
+          "type": "password",
+          "name": "password",
+          "id": "inputPassword",
+          "placeholder": "password",
+          "text": ""
+        },
+        {
+          "tag": "button",
+          "type": "submit",
+          "name": "",
+          "id": "parentSubmitButton",
+          "placeholder": "",
+          "text": "Login"
+        }
+      ]
+    },
+    {
+      "action": "http://mitsims.in/studentLogin/studentReDirect.action?personType=parent",
+      "method": "post",
+      "inputs": []
+    },
+    {
+      "action": "http://mitsims.in/admissionLogin/admissionLogin.action?",
+      "method": "post",
+      "inputs": [
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "userId",
+          "id": "inputEmail",
+          "placeholder": "Email-Id",
+          "text": ""
+        },
+        {
+          "tag": "input",
+          "type": "password",
+          "name": "password",
+          "id": "inputPassword",
+          "placeholder": "password",
+          "text": ""
+        },
+        {
+          "tag": "button",
+          "type": "submit",
+          "name": "",
+          "id": "admissionLoginButton",
+          "placeholder": "",
+          "text": "Login"
+        }
+      ]
+    },
+    {
+      "action": "http://mitsims.in/facultyForgotPassword.action",
+      "method": "post",
+      "inputs": [
+        {
+          "tag": "input",
+          "type": "email",
+          "name": "userId",
+          "id": "emailId",
+          "placeholder": "",
+          "text": ""
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "name": "",
+          "id": "",
+          "placeholder": "",
+          "text": "Close"
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "name": "",
+          "id": "facultyForgotButton",
+          "placeholder": "",
+          "text": "Send Password"
+        }
+      ]
+    },
+    {
+      "action": "http://mitsims.in/studentLogin/forgotPassword.action?personType=student",
+      "method": "post",
+      "inputs": [
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "userId",
+          "id": "usn",
+          "placeholder": "Register No",
+          "text": ""
+        },
+        {
+          "tag": "input",
+          "type": "email",
+          "name": "emailId",
+          "id": "emailId",
+          "placeholder": "Registered Email Id",
+          "text": ""
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "name": "",
+          "id": "",
+          "placeholder": "",
+          "text": "Close"
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "name": "",
+          "id": "studentForgotButton",
+          "placeholder": "",
+          "text": "Send Password"
+        }
+      ]
+    },
+    {
+      "action": "http://mitsims.in/studentLogin/forgotPassword.action?personType=parent",
+      "method": "post",
+      "inputs": [
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "userId",
+          "id": "usn",
+          "placeholder": "Register No",
+          "text": ""
+        },
+        {
+          "tag": "input",
+          "type": "email",
+          "name": "emailId",
+          "id": "emailId",
+          "placeholder": "Registered Email Id",
+          "text": ""
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "name": "",
+          "id": "",
+          "placeholder": "",
+          "text": "Close"
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "name": "",
+          "id": "parentForgotButton",
+          "placeholder": "",
+          "text": "Send Password"
+        }
+      ]
+    },
+    {
+      "action": "http://mitsims.in/applicantForgotPassword.action",
+      "method": "post",
+      "inputs": [
+        {
+          "tag": "input",
+          "type": "email",
+          "name": "userId",
+          "id": "emailId",
+          "placeholder": "",
+          "text": ""
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "name": "",
+          "id": "",
+          "placeholder": "",
+          "text": "Close"
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "name": "",
+          "id": "admissionForgotButton",
+          "placeholder": "",
+          "text": "Send Password"
+        }
+      ]
+    },
+    {
+      "action": "http://mitsims.in/admissionLogin/createAccount.action?",
+      "method": "post",
+      "inputs": [
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "applicant.firstName",
+          "id": "firstName",
+          "placeholder": "",
+          "text": ""
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "applicant.middleName",
+          "id": "middleName",
+          "placeholder": "",
+          "text": ""
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "applicant.lastName",
+          "id": "lastName",
+          "placeholder": "",
+          "text": ""
+        },
+        {
+          "tag": "input",
+          "type": "email",
+          "name": "applicant.userId",
+          "id": "emailId",
+          "placeholder": "",
+          "text": ""
+        },
+        {
+          "tag": "input",
+          "type": "password",
+          "name": "applicant.password",
+          "id": "applicantPassword",
+          "placeholder": "",
+          "text": ""
+        },
+        {
+          "tag": "input",
+          "type": "password",
+          "name": "conformPassword",
+          "id": "confirmApplicantPassword",
+          "placeholder": "",
+          "text": ""
+        },
+        {
+          "tag": "input",
+          "type": "number",
+          "name": "applicant.contactNumber",
+          "id": "contactNumber",
+          "placeholder": "",
+          "text": ""
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "name": "",
+          "id": "",
+          "placeholder": "",
+          "text": "Close"
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "name": "",
+          "id": "admissionCreateProfileButton",
+          "placeholder": "",
+          "text": "Create Profile"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "text": "MITS | GEMS",
+      "href": "http://mitsims.in/#"
+    },
+    {
+      "text": "Staff",
+      "href": "http://mitsims.in/#"
+    },
+    {
+      "text": "Student",
+      "href": "http://mitsims.in/#"
+    },
+    {
+      "text": "Parent",
+      "href": "http://mitsims.in/#"
+    },
+    {
+      "text": "Forgot Password?",
+      "href": "http://mitsims.in/#"
+    },
+    {
+      "text": "Download our Android app",
+      "href": "http://mitsims.in/appLogin/getAppUpdate.action?appType=staff"
+    },
+    {
+      "text": "Forgot Password?",
+      "href": "http://mitsims.in/#"
+    },
+    {
+      "text": "Download our Android app",
+      "href": "http://mitsims.in/appLogin/getAppUpdate.action?appType=student"
+    },
+    {
+      "text": "Forgot Password?",
+      "href": "http://mitsims.in/#"
+    },
+    {
+      "text": "New User? Create Profile",
+      "href": "http://mitsims.in/#"
+    },
+    {
+      "text": "Forgot Password?",
+      "href": "http://mitsims.in/#"
+    },
+    {
+      "text": "",
+      "href": "http://mitsims.in/#"
+    },
+    {
+      "text": "© 2017 - Advaya Softech Pvt Ltd. All Rights Reserved.",
+      "href": "http://www.advayasoftech.com/"
+    },
+    {
+      "text": "Terms of Use",
+      "href": "http://mitsims.in/#"
+    },
+    {
+      "text": "Privacy Policy",
+      "href": "http://mitsims.in/#"
+    }
+  ],
+  "consoleMessages": [
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    }
+  ],
+  "failedRequests": []
+}
